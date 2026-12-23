@@ -3,15 +3,16 @@ CÓMO CAMBIAR LA MISIÓN EN https://raiderslatam.github.io
 
 El sitio muestra una sola misión: la vigente. Cada misión nueva reemplaza a la anterior en el mismo link.
 
-  index.html      la historia (es lo primero que se ve)
+  index.html      el video (es lo primero que se ve)
   briefing.html   el briefing completo
-  recursos/       dibujos, tipografías e imagen de vista previa
+  recursos/       video, imágenes y tipografías
 
 1) Entrá a https://github.com/raiderslatam/raiderslatam.github.io
 2) "Add file" > "Upload files".
 3) Arrastrá lo que hay ADENTRO de la carpeta "raiders-latam-sitio":
    index.html, briefing.html y la carpeta recursos.
-4) "Commit changes". En 1 o 2 minutos se ve en el mismo link.
+4) Esperá a que termine de cargar el video (unos 21 MB) y tocá "Commit changes".
+   GitHub acepta hasta 25 MB por archivo desde la página.
 
 Si seguís viendo la misión vieja, recargá con Ctrl + F5.
 
