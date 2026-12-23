@@ -29,9 +29,9 @@ video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;backgr
 .mandos>*{font:inherit;font-weight:700;color:#f4f6f8;background:#151a23;border:1px solid #39424f;min-height:46px;padding:0 18px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer}
 .mandos>*:hover{border-color:#ffb95e}
 #son.falta{background:#ffb95e;border-color:#ffb95e;color:#14100a}
-.mandos a{margin-left:auto}
-.fin .mandos a{background:#c8202f;border-color:#c8202f}
-@media (max-width:640px){.mandos>*{flex:1 1 42%;padding:0 10px}.mandos a{margin:0}}
+.mandos .red{margin-left:auto}.mandos .red+.red{margin-left:0}
+.fin .mandos .br{background:#c8202f;border-color:#c8202f}
+@media (max-width:640px){.mandos>*{flex:1 1 42%;padding:0 10px}.mandos .red{margin:0}}
 </style>
 </head>
 <body>
@@ -45,7 +45,9 @@ video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;backgr
     <button id="son" class="falta" type="button">Ver con sonido</button>
     <button id="pau" type="button">Reproducir</button>
     <button id="com" type="button">Pantalla completa</button>
-    <a href="briefing.html">Leer el briefing</a>
+    <a class="br" href="briefing.html?v=video">Leer el briefing</a>
+    <a class="red" href="https://discord.gg/jAw9Sa6cn" target="_blank" rel="noopener">Discord</a>
+    <a class="red" href="https://www.tiktok.com/@raiderslatamoficial" target="_blank" rel="noopener">TikTok</a>
   </div>
 </main>
 <script>
