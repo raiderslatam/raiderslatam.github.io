@@ -7,7 +7,7 @@
 <meta name="description" content="Informe de situación operacional de la Operación Stolen Christmas. Raiders Latam.">
 <meta property="og:title" content="Briefing: Operación Stolen Christmas">
 <meta property="og:description" content="Informe de situación operacional. Isla de Djalka.">
-<meta property="og:image" content="https://raiderslatam.github.io/recursos/portada.jpg">
+<meta property="og:image" content="https://raiderslatam.github.io/recursos/portada.jpg?v=2">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0a0f1b">
 <style>
@@ -18,7 +18,7 @@
 body{margin:0;background:var(--noche);color:var(--nieve);font:400 clamp(1rem,.96rem + .2vw,1.12rem)/1.6 B612,"Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 :focus-visible{outline:3px solid var(--calor);outline-offset:3px}
 h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
-header{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-end;background:#0a0f1b url("recursos/casa.jpg") 50% 40%/cover}
+header{position:relative;min-height:min(86vh,760px);display:flex;align-items:flex-end;background:#0a0f1b url("recursos/casa.jpg?v=2") 50% 40%/cover}
 header::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgb(10 15 27/.25),rgb(10 15 27/.05) 35%,var(--noche))}
 .w{position:relative;width:100%;max-width:1120px;margin:auto;padding-inline:var(--lado)}
 header .w{margin-bottom:0;padding-bottom:26px;display:grid;gap:18px;justify-items:start}
@@ -48,7 +48,7 @@ footer{border-top:1px solid var(--linea)}footer .w{display:flex;flex-wrap:wrap;g
 <header><div class="w">
   <h1>Stolen Christmas</h1>
   <div class="luces" aria-hidden="true"><i style="--c:#ff3b30"></i><i style="--c:#31d158"></i><i style="--c:#ffb340"></i><i style="--c:#4a90ff"></i><i style="--c:#ff3b30"></i><i style="--c:#31d158"></i><i style="--c:#ffb340"></i><i style="--c:#4a90ff"></i><i style="--c:#ff3b30"></i><i style="--c:#31d158"></i><i style="--c:#ffb340"></i></div>
-  <a class="b" href="./?v=video">Ver el video</a>
+  <a class="b" href="./?v=2">Ver el video</a>
 </div></header>
 <main class="w">
   <dl>
@@ -58,28 +58,34 @@ footer{border-top:1px solid var(--linea)}footer .w{display:flex;flex-wrap:wrap;g
     <div><dt>Emite</dt><dd>Comandante Jults</dd></div>
   </dl>
   <section><h2>Contexto</h2><div>
-    <p>Tras el exitoso rescate de Santa Claus el año pasado, se descubrió que durante su secuestro grupos criminales robaron numerosos regalos en la isla de Djalka.</p>
-    <p>Estas bandas se atrincheraron en diversas ciudades y ocultaron los regalos en casas específicas, que Santa marcó con decoraciones navideñas.</p>
+    <p>Los servicios de inteligencia confirmaron que el Grinch puso en marcha un plan para arruinar la Navidad. Envió a sus súbditos a la isla de Djalka a robar los regalos destinados a miles de hogares y a ocultarlos en distintas localidades, bajo vigilancia armada.</p>
+    <p>El enemigo tiene posiciones defensivas en varios sectores de la isla. Los regalos están ocultos en casas que Santa Claus identificó previamente con decoraciones navideñas visibles.</p>
   </div></section>
-  <section><h2>Misión</h2><p class="g">Ejecutar un convoy terrestre a través de toda la isla, asegurar cada casa marcada y recuperar los regalos robados.</p></section>
+  <section><h2>Misión</h2><div>
+    <p class="g">Localizar y asegurar todas las casas marcadas, recuperar los regalos y entregárselos a Santa Claus.</p>
+    <p style="margin-top:1.2em">Raiders Latam hará una inserción aérea desde el portaaviones, establecerá una fuerza terrestre y avanzará en convoy a través de la isla de Djalka, llevando los regalos de forma segura hasta el punto de entrega.</p>
+    <p>Completada la recuperación, el convoy se reunirá con Santa Claus y le entregará la totalidad de los regalos para que pueda continuar con el reparto navideño.</p>
+  </div></section>
   <section><h2>Objetivos</h2><div class="d">
-    <div><h3>Primarios</h3><ul class="f"><li>Recuperar los regalos en todas las casas marcadas.</li><li>Mantener operativo el convoy durante toda la operación.</li></ul></div>
-    <div><h3>Secundarios</h3><ul class="f"><li>Neutralizar las fuerzas hostiles en la zona.</li><li>Mantener operativo el C-130.</li></ul></div>
+    <div><h3>Primarios</h3><ul class="f"><li>Localizar y recuperar los regalos de todas las casas marcadas por Santa Claus.</li><li>Mantener operativo el convoy durante el avance por la isla.</li><li>Entregar todos los regalos recuperados a Santa Claus al finalizar la operación.</li></ul></div>
+    <div><h3>Secundarios</h3><ul class="f"><li>Neutralizar o expulsar a las fuerzas hostiles que amenacen el avance.</li><li>Mantener operativo el apoyo aéreo y los medios de transporte durante la misión.</li></ul></div>
   </div></section>
   <section><h2>Fuerzas enemigas</h2><div>
-    <ul class="f"><li>Bandas criminales fuertemente armadas.</li><li>Control urbano, posiciones improvisadas y vehículos ligeros.</li><li>Capacidad de emboscada en ciudades.</li></ul>
-    <figure><img src="recursos/hostiles.jpg" width="1280" height="720" loading="lazy" alt="Vista térmica de una ciudad con dos vehículos marcados como hostiles"></figure>
+    <ul class="f"><li>Súbditos del Grinch organizados en grupos armados.</li><li>Posiciones defensivas y puestos de vigilancia en sectores urbanos.</li><li>Vehículos ligeros y capacidad para emboscar al convoy.</li><li>Custodia permanente de los lugares donde se almacenan los regalos.</li></ul>
+    <figure><img src="recursos/hostiles.jpg?v=2" width="1280" height="720" loading="lazy" alt="Vista térmica de una ciudad con dos vehículos marcados como hostiles"></figure>
   </div></section>
   <section><h2>Fuerzas aliadas y recursos</h2><div>
     <div class="d">
-      <div><h3>Desde el portaviones</h3><ul class="f"><li><b>1 HEMTT de carga</b><span>Regalos recuperados y municiones</span></li><li><b>3 HEMTT de transporte</b></li></ul></div>
-      <div><h3>Aéreo</h3><ul class="f"><li><b>2 H1-Y</b></li><li><b>1 C-130 artillado</b><span>Apoyo aéreo y reconocimiento</span></li></ul></div>
+      <div><h3>Medios terrestres</h3><ul class="f"><li><b>3 vehículos de transporte</b></li><li><b>2 vehículos blindados</b></li></ul></div>
+      <div><h3>Medios aéreos</h3><ul class="f"><li><b>3 helicópteros UH-1</b><span>Transporte y apoyo a las fuerzas terrestres</span></li><li><b>1 C-130 artillado</b><span>Apoyo aéreo y reconocimiento</span></li></ul></div>
     </div>
-    <figure><img src="recursos/convoy.jpg" width="1280" height="720" loading="lazy" alt="Vista térmica del convoy de cuatro HEMTT con dos H1-Y volando encima"></figure>
+    <figure><img src="recursos/convoy.jpg?v=2" width="1280" height="720" loading="lazy" alt="Vista térmica del convoy de cinco vehículos con tres UH-1 volando encima"></figure>
   </div></section>
-  <section><h2>Concepto de operaciones</h2><ol class="n"><li>Inserción inicial por vía aérea.</li><li>Inicio del convoy desde el norte de la isla.</li><li>Localizar cada casa marcada por Santa.</li><li>Recuperar y asegurar los regalos.</li><li>El C-130 proporciona apoyo aéreo y reconocimiento.</li><li>Extracción final al completar las recuperaciones.</li></ol></section>
-  <section><h2>Criterios de éxito</h2><ul class="k"><li>Todos los regalos recuperados.</li><li>Convoy completo.</li><li>Fuego aéreo efectivo.</li><li>Santa recupera su inventario oficial.</li></ul></section>
+  <section><h2>Concepto de operaciones</h2><ol class="n"><li>Inserción inicial de las fuerzas mediante transporte aéreo desde el portaaviones.</li><li>Organización e inicio del convoy terrestre en la isla.</li><li>Avance por las localidades y sectores bajo control enemigo.</li><li>Identificación y aseguramiento de las casas marcadas con decoraciones navideñas.</li><li>Recuperación y traslado de los regalos hacia el punto de reunión.</li><li>El C-130 da apoyo aéreo y reconocimiento durante toda la operación.</li><li>Con todos los regalos reunidos, el convoy va al punto de entrega y los pone a disposición de Santa Claus.</li></ol></section>
+  <section><h2>Criterios de éxito</h2><div><ul class="k"><li>Todos los regalos marcados fueron recuperados.</li><li>Los regalos llegan de forma segura al punto de entrega.</li><li>Santa Claus recibe el cargamento completo para hacer el reparto.</li><li>La fuerza mantiene capacidad operativa suficiente para la extracción o el repliegue.</li></ul>
+    <figure><img src="recursos/entrega.jpg?v=2" width="1280" height="720" loading="lazy" alt="El convoy llega de noche al punto de entrega, donde esperan Santa y su trineo"></figure>
+  </div></section>
 </main>
-<footer><div class="w"><span>Raiders Latam, comunidad de Arma 3</span><span class="r"><a href="https://discord.gg/jAw9Sa6cn" target="_blank" rel="noopener">Discord</a><a href="https://www.tiktok.com/@raiderslatamoficial" target="_blank" rel="noopener">TikTok</a></span><a class="b" href="./?v=video">Ver el video</a></div></footer>
+<footer><div class="w"><span>Raiders Latam, comunidad de Arma 3</span><span class="r"><a href="https://discord.gg/jAw9Sa6cn" target="_blank" rel="noopener">Discord</a><a href="https://www.tiktok.com/@raiderslatamoficial" target="_blank" rel="noopener">TikTok</a></span><a class="b" href="./?v=2">Ver el video</a></div></footer>
 </body>
 </html>
